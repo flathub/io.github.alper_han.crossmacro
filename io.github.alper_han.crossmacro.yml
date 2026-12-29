@@ -86,8 +86,8 @@ modules:
       # Main source from GitHub
       - type: git
         url: https://github.com/alper-han/CrossMacro.git
-        tag: v1.5.3
-        commit: bcb2e9dcfbc250a87c7eb40a52a97cadc6632ef0
+        tag: v1.6.0
+        commit: 94ed2afcde21c2b287cdfe47ff55fe37be42fcfb
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
